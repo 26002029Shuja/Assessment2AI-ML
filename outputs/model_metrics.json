@@ -1,0 +1,53 @@
+{
+  "best_model": "Random Forest",
+  "comparison": [
+    {
+      "Model": "Random Forest",
+      "Best Params": "Default / baseline",
+      "CV Best R2": NaN,
+      "Test MAE": 27298.39863387978,
+      "Test RMSE": 111445.31399058005,
+      "Test R2": 0.861622674567689
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Best Params": "Default / baseline",
+      "CV Best R2": NaN,
+      "Test MAE": 31898.62964016075,
+      "Test RMSE": 113100.79808994042,
+      "Test R2": 0.8574810391912124
+    },
+    {
+      "Model": "Gradient Boosting Tuned",
+      "Best Params": {
+        "model__learning_rate": 0.05,
+        "model__max_depth": 2,
+        "model__n_estimators": 150
+      },
+      "CV Best R2": 0.5133086539511708,
+      "Test MAE": 41653.00997520982,
+      "Test RMSE": 114833.92332639519,
+      "Test R2": 0.8530797313993845
+    },
+    {
+      "Model": "Random Forest Tuned",
+      "Best Params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 100
+      },
+      "CV Best R2": 0.5116058578109416,
+      "Test MAE": 28026.107418032792,
+      "Test RMSE": 115086.04841710035,
+      "Test R2": 0.8524338778169955
+    },
+    {
+      "Model": "Linear Regression",
+      "Best Params": "Default / baseline",
+      "CV Best R2": NaN,
+      "Test MAE": 84009.36441330031,
+      "Test RMSE": 194137.40766339976,
+      "Test R2": 0.5800865743956327
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "raw_shape": [
+    1218,
+    11
+  ],
+  "clean_shape": [
+    1217,
+    18
+  ],
+  "target": "price_usd",
+  "features": [
+    "Company Names",
+    "Cars Names",
+    "Engines",
+    "Fuel Types",
+    "cc_capacity",
+    "horsepower",
+    "top_speed_kmh",
+    "acceleration_0_100",
+    "seats_num",
+    "torque_nm"
+  ],
+  "unique_companies": 31,
+  "unique_car_names": 1198,
+  "mean_price_usd": 138036.9527526705,
+  "median_price_usd": 42500.0,
+  "best_model": "Random Forest",
+  "best_test_r2": 0.861622674567689,
+  "best_test_mae": 27298.39863387978,
+  "best_test_rmse": 111445.31399058005
+}
